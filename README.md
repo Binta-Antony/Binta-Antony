@@ -1,16 +1,22 @@
-## Hi there 👋
+## 👩‍💻 About Me
 
-<!--
-**Binta-Antony/Binta-Antony** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 MSc in Data Science, AI & Digital Business
+- 💻 B.Tech in Computer Science Engineering
+- 📊 Passionate about Data Analysis, Machine Learning, and Data Visualization
+- 🌍 Based in Berlin, Germany
+- 🚀 Currently seeking Data Analyst / Data Science internships and open to new opportunities
+- 🧠 Experienced with Python, Pandas, SQL, and Machine Learning projects
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ Tech Stack
+
+Python • SQL • Pandas • NumPy • Scikit-learn  
+Matplotlib • Seaborn • Excel  
+React • HTML • CSS • Git • GitHub
+
+## 🎯 Career Interests
+
+- Data Analysis
+- Machine Learning
+- Data Visualization
+- AI Applications
